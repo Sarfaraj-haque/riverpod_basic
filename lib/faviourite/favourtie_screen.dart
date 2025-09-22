@@ -23,8 +23,8 @@ class FavouriteScreen extends ConsumerWidget {
           mainAxisSize: MainAxisSize.min,
           children: [
             TextField(
-              decoration: const InputDecoration(
-                hint: Text("Search......"),
+              decoration:  InputDecoration(
+                hintText: "Search......",
                 border: OutlineInputBorder(),
               ),
               onChanged: (value) {},
